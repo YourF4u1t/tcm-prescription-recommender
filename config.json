@@ -1,0 +1,134 @@
+{
+  "committee": {
+    "share": 0.1,
+    "epochs": 8,
+    "sampling_seed_offset": 217709,
+    "members": [
+      {
+        "components": 6,
+        "seed": 3748830
+      },
+      {
+        "components": 6,
+        "seed": 9945357
+      },
+      {
+        "components": 12,
+        "seed": 6213806
+      },
+      {
+        "components": 18,
+        "seed": 3806660
+      },
+      {
+        "components": 6,
+        "seed": 4111621
+      },
+      {
+        "components": 6,
+        "seed": 8939481
+      },
+      {
+        "components": 12,
+        "seed": 2550770
+      },
+      {
+        "components": 18,
+        "seed": 3516776
+      }
+    ]
+  },
+  "ranking": {
+    "environment": {
+      "environment_blocks": 6,
+      "environment_rank": 8,
+      "fixed_block_prior": [
+        0.1666666716337204,
+        0.1666666716337204,
+        0.1666666716337204,
+        0.1666666716337204,
+        0.1666666716337204,
+        0.1666666716337204
+      ],
+      "share": 0.1
+    },
+    "mixtures": [
+      {
+        "checkpoint": "members/0.npz",
+        "components": 6
+      },
+      {
+        "checkpoint": "members/1.npz",
+        "components": 6
+      },
+      {
+        "checkpoint": "members/2.npz",
+        "components": 6
+      },
+      {
+        "checkpoint": "members/3.npz",
+        "components": 12
+      },
+      {
+        "checkpoint": "restart_weights.npz",
+        "components": 6
+      }
+    ],
+    "paired_models": [
+      {
+        "index": 0,
+        "components": 6,
+        "fraction": 0.55,
+        "checkpoint": "replacements/0.npz"
+      },
+      {
+        "index": 2,
+        "components": 6,
+        "fraction": 0.85,
+        "checkpoint": "replacements/2.npz"
+      }
+    ],
+    "weights": [
+      0.5,
+      0.04566513001918793,
+      0.08584366738796234,
+      0.1795424073934555,
+      0.033926576375961304,
+      0.15502221882343292,
+      0.6000000238418579
+    ],
+    "rank_curve": {
+      "limit": 32,
+      "share": 0.2,
+      "style": "global_curve"
+    },
+    "spline": {
+      "global_precision": [
+        35.0,
+        120.0
+      ],
+      "knot": 0.4,
+      "position": 0.5,
+      "strength": 0.36,
+      "symptom_precision": [
+        140.0,
+        320.0
+      ]
+    }
+  },
+  "first_herb": {
+    "batch_size": 22,
+    "support_threshold": 6,
+    "shares": [
+      0.025,
+      0.05
+    ]
+  },
+  "attribution": {
+    "background": 0.18,
+    "min_symptoms": 2,
+    "overlay": 0.05,
+    "pseudo_cases": 200.0,
+    "steps": 16
+  }
+}
